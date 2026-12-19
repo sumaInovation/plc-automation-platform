@@ -68,6 +68,7 @@ function RegisterFormContent() {
       `*Preferred Day:* ${encodeURIComponent(day)}`;
 
     window.open(`https://wa.me{whatsappNumber}?text=${text}`, '_blank');
+
   };
 
   const activeClass = 'font-semibold text-[#2C6E9E] underline cursor-pointer';
