@@ -120,7 +120,8 @@ export default async function HomePage() {
             </div>
           </div>
 
-          <div className="hidden md:flex justify-center opacity-90"[STRIPPED 25 bytes]"320" height="220" viewBox="0 0 320 220">
+          <div className="hidden md:flex justify-center opacity-90">
+            <svg width="320" height="220" viewBox="0 0 320 220">
               <line x1="20" y1="10" x2="20" y2="210" stroke="#2C6E9E" strokeWidth="3" />
               <line x1="300" y1="10" x2="300" y2="210" stroke="#2C6E9E" strokeWidth="3" />
               <line x1="20" y1="50" x2="120" y2="50" stroke="#475569" strokeWidth="2" />
@@ -156,7 +157,7 @@ export default async function HomePage() {
           </div>
           <div>
             <p className="font-bold text-slate-900">✓ සැබෑ PLC උපකරණ සමඟ පුහුණුව</p>
-            <p className="text-sm text-slate-500">【entity-Siemens¦canonical_name=Siemens】 / Mitsubishi</p>
+            <p className="text-sm text-slate-500"> 【entity-Siemens¦canonical_name=Siemens】 / Mitsubishi</p>
           </div>
           <div>
             <p className="font-bold text-slate-900">✓ බැංකු තැන්පතු පහසුකම</p>
@@ -176,7 +177,7 @@ export default async function HomePage() {
               වර්ගීකරණයන් ළඟදීම එක් කෙරේ.
             </p>
           ) : (
-            categories.map((cat: any) => (
+            categories.map((cat) => (
               <Link
                 key={cat._id}
                 href={`/shop?category=${cat.slug}`}
@@ -212,7 +213,7 @@ export default async function HomePage() {
           </p>
         ) : (
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
-            {products.map((product: any) => (
+            {products.map((product) => (
               <ProductCard key={product._id} product={product} />
             ))}
           </div>
@@ -240,7 +241,7 @@ export default async function HomePage() {
           </p>
         ) : (
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {courses.map((course: any) => (
+            {courses.map((course) => (
               <CourseCard key={course._id} course={course} />
             ))}
           </div>
