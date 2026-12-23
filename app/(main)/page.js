@@ -64,60 +64,60 @@ export default async function HomePage() {
 
   return (
     <div>
-      {/* HERO SECTION - BILINGUAL BUTTONS */}
+      {/* HERO SECTION - MOBILE COMPACT & UPDATED SINHALA COPY */}
       <section className="relative overflow-hidden bg-[#131B22] text-white">
-        <div className="max-w-7xl mx-auto px-6 py-16 md:py-24 grid md:grid-cols-2 gap-12 items-center">
+        <div className="max-w-7xl mx-auto px-5 py-6 md:py-20 grid md:grid-cols-2 gap-8 items-center">
           <div>
-            <p className="text-xs tracking-wider text-[#F5A623] font-semibold mb-4">
-              ශ්‍රී ලංකාවේ ප්‍රමුඛතම PLC, Robotics සහ Automation පුහුණු හා උපාංග ආයතනය
+            <p className="text-[11px] md:text-xs tracking-wide text-[#F5A623] font-semibold mb-2">
+              ශ්‍රී ලංකාවේ PLC, Robotics පාඨමාලා සහ ඉලෙක්ට්‍රොනික උපාංග ආයතනය
             </p>
-            <h1 className="font-[family-name:var(--font-display)] text-3xl md:text-5xl font-bold leading-snug mb-5">
-              නිකන්ම තියරි කටපාඩම් නොකර, ඇත්තම උපකරණ අතින් අල්ලලා තාක්ෂණය ඉගෙන ගන්න.
+            <h1 className="font-[family-name:var(--font-display)] text-2xl md:text-5xl font-bold leading-snug mb-3">
+              ප්‍රායෝගික පාඨමාලා සමඟින් නවීන තාක්ෂණය ඉගෙන ගන්න.
             </h1>
-            <p className="text-slate-300 text-base md:text-lg mb-8 max-w-xl leading-relaxed">
-              පාසල් දරුවන්ට රොබෝ තාක්ෂණය, තරුණ ඔබට කර්මාන්තශාලා PLC ස්වයංක්‍රීයකරණය (Automation) සහ ඔබේ ව්‍යාපෘතිවලට අවශ්‍ය සියලුම ඉලෙක්ට්‍රොනික උපාංග එකම තැනකින්.
+            <p className="text-slate-300 text-xs md:text-base mb-4 max-w-xl leading-relaxed">
+              දරුවන් සඳහා රොබෝ තාක්ෂණය (AI & Kids Robotics), තරුණ ඔබ සඳහා PLC පාඨමාලා (PLC Programming) සහ ඔබට අවශ්‍ය ඉලෙක්ට්‍රොනික උපාංග (Electronics Shop) එකම තැනකින්.
             </p>
 
             {/* 3 MAIN BILINGUAL ACTION BUTTONS */}
-            <div className="flex flex-col gap-3.5 max-w-md">
+            <div className="flex flex-col gap-2.5 max-w-md">
               <Link
                 href="/courses"
-                className="bg-[#F5A623] text-[#131B22] px-6 py-3.5 rounded-lg hover:bg-[#e0951a] transition-colors text-center shadow-md flex flex-col items-center"
+                className="bg-[#F5A623] text-[#131B22] px-4 py-2.5 rounded-lg hover:bg-[#e0951a] transition-colors text-center shadow-md flex flex-col items-center"
               >
-                <span className="font-bold text-base">
+                <span className="font-bold text-sm md:text-base">
                   දරුවන්ගේ රොබෝ තාක්ෂණ පාඨමාලාවට එක්වන්න
                 </span>
-                <span className="text-xs font-semibold opacity-85 mt-0.5">
-                  Kids Robotics &amp; AI Course
+                <span className="text-[11px] font-semibold opacity-85">
+                  Kids Robotics & AI Course
                 </span>
               </Link>
 
               <Link
                 href="/courses"
-                className="bg-[#2C6E9E] text-white px-6 py-3.5 rounded-lg hover:bg-[#235880] transition-colors text-center shadow-md flex flex-col items-center"
+                className="bg-[#2C6E9E] text-white px-4 py-2.5 rounded-lg hover:bg-[#235880] transition-colors text-center shadow-md flex flex-col items-center"
               >
-                <span className="font-bold text-base">
+                <span className="font-bold text-sm md:text-base">
                   PLC සහ Automation ප්‍රායෝගිකව ඉගෙන ගන්න
                 </span>
-                <span className="text-xs font-medium text-blue-100 mt-0.5">
-                  Practical PLC &amp; Automation Training
+                <span className="text-[11px] font-medium text-blue-100">
+                  Practical PLC & Automation Training
                 </span>
               </Link>
 
               <Link
                 href="/shop"
-                className="border border-slate-500 text-white px-6 py-3.5 rounded-lg hover:border-slate-300 hover:bg-white/5 transition-colors text-center flex flex-col items-center"
+                className="border border-slate-500 text-white px-4 py-2.5 rounded-lg hover:border-slate-300 hover:bg-white/5 transition-colors text-center flex flex-col items-center"
               >
-                <span className="font-semibold text-base">
+                <span className="font-semibold text-sm md:text-base">
                   ඉලෙක්ට්‍රොනික උපාංග මිලදී ගන්න
                 </span>
-                <span className="text-xs text-slate-300 mt-0.5">
-                  Shop Electronics &amp; PLC Components
+                <span className="text-[11px] text-slate-300">
+                  Shop Electronics & PLC Components
                 </span>
               </Link>
             </div>
 
-            <p className="mt-5 text-xs text-slate-400">
+            <p className="mt-3 text-[11px] md:text-xs text-slate-400">
               ✓ දිවයින පුරා බෙදාහැරීම • ✓ ඇත්තම PLC උපකරණ • ✓ Bank Transfer පහසුකම
             </p>
           </div>
@@ -150,6 +150,17 @@ export default async function HomePage() {
           </div>
         </div>
       </section>
+      {/* Part 1 Hero section ekata pahalin me closing tags saha sections danna */}
+      <section className="bg-white border-b border-slate-200 py-4 text-center grid sm:grid-cols-3">
+        <div>✓ දිවයින පුරා බෙදාහැරීම</div>
+        <div>✓ ඇත්තම PLC උපකරණ</div>
+        <div>✓ Bank Transfer පහසුකම</div>
+      </section>
+      {/* Categories, Products, Courses, saha Built For sections */}
+    </div>
+  );
+}
+
 
       {/* TRUST BAR - LOCAL */}
       <section className="bg-white border-b border-slate-200">
